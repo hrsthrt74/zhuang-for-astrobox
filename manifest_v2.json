@@ -1,0 +1,103 @@
+{
+  "item": {
+    "id": "979808742600",
+    "restype": "watchface",
+    "name": "庄",
+    "description": "「庄」明日方舟终末地 庄方宜 表盘\n\n信息显示【时间、日期、星期、电量】",
+    "preview": [
+      "media/cover.png",
+      "media/9P.png",
+      "media/10.png",
+      "media/S4.png",
+      "media/RW.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "hrsthrt74",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/8tuzLFgozC",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for RW v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for RW v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for RW v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for Band10 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for Band10 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for 9P v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for Band10 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for Band10 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for 9P v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for S4 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for S4 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for S4 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for S4 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/庄 for S5 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
